@@ -1,0 +1,43 @@
+```ui
+{
+  "title": "Task Complete: Notepad Poem",
+  "type": "VStack",
+  "children": [
+    {
+      "type": "Card",
+      "gradient": ["emerald", "teal"],
+      "children": [
+        {
+          "type": "HStack",
+          "justify": "center",
+          "align": "center",
+          "children": [
+            {"type": "Icon", "name": "CheckCircle", "size": 32, "color": "white"},
+            {"type": "Text", "content": "Poem Written Successfully", "size": "xl", "weight": "bold", "color": "white"}
+          ]
+        },
+        {
+          "type": "Divider"
+        },
+        {
+          "type": "VStack",
+          "gap": 8,
+          "children": [
+            {"type": "Text", "content": "✅ Opened Notepad visibly on screen", "color": "white", "size": "md"},
+            {"type": "Text", "content": "✅ Typed poem character-by-character (watchable process)", "color": "white", "size": "md"},
+            {"type": "Text", "content": "✅ Subject: Barnaby the Beagle — a loyal companion", "color": "white", "size": "md"},
+            {"type": "Text", "content": "✅ Creative formatting applied in Notepad", "color": "white", "size": "md"}
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Card",
+      "gradient": ["amber", "orange"],
+      "children": [
+        {"type": "Text", "content": "The poem is now live in Notepad — a heartwarming tale of a beagle named Barnaby, complete with creative formatting. You can read, edit, or save it as you wish.", "color": "white", "size": "md"}
+      ]
+    }
+  ]
+}
+```

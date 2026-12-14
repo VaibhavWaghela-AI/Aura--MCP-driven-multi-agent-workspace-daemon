@@ -31,6 +31,7 @@ Python orchestrator (FastAPI + LangGraph)
 | --- | --- |
 | `AuraOS/apps/desktop-ui` | React + Vite desktop app (Electron shell) |
 | `AuraOS/apps/api-gateway` | Node.js WebSocket gateway |
+| `AuraOS/packages/orchestrator` | FastAPI server, LangGraph supervisor and agents (SysAdmin, Web Operator), self-healing graph, guardrails, proactive daemon |
 | `AuraOS/packages/auraos` | Orchestrator modules: supervisor, self-healing graph, memory, LLM factory, plugins |
 | `AuraOS/packages/mcp_system` | MCP client manager, MCP server and tool set |
 | `AuraOS/JARVIS_ROADMAP.md` | Roadmap |
@@ -48,7 +49,7 @@ cp apps/api-gateway/.env.example apps/api-gateway/.env
 cp mcp_servers.example.json mcp_servers.json   # add tokens for the tools you use
 ```
 
-Set `LLM_PROVIDER=mock` in `.env` to run the full graph and tools without spending API credits. The full step-by-step guide for starting all three services is in [AuraOS/SETUP.md](AuraOS/SETUP.md).
+Set `LLM_PROVIDER=mock` in `.env` to run the full graph and tools without spending API credits. Copy `AuraOS/packages/orchestrator/settings.example.json` to `settings.json` and add your key, then start the orchestrator with `python server_v2.py` from that folder. The full step-by-step guide for all three services is in [AuraOS/SETUP.md](AuraOS/SETUP.md).
 
 ## Tech stack
 
