@@ -50,3 +50,6 @@ contacts.json
 credentials.json
 token.json
 mcp_servers.json
+
+# Aura memory databases
+.aura_memory/

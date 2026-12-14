@@ -1,0 +1,11 @@
+# Private runtime data: never commit
+.aura_memory/
+.auraos_browser_profile/
+*.sqlite
+*.sqlite3
+settings.json
+screen_capture.png
+gold_price_report.txt
+%USERPROFILE%/
+WAGHELA/
+__pycache__/
